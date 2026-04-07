@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/String-increasing-gradually/String-increasing-gradually.iml" filepath="$PROJECT_DIR$/String-increasing-gradually/String-increasing-gradually.iml" />
+      <module fileurl="file://$PROJECT_DIR$/implement-tim-kiem-nhi-phan/implement-tim-kiem-nhi-phan.iml" filepath="$PROJECT_DIR$/implement-tim-kiem-nhi-phan/implement-tim-kiem-nhi-phan.iml" />
+      <module fileurl="file://$PROJECT_DIR$/thuat-toan-tim-kiem.iml" filepath="$PROJECT_DIR$/thuat-toan-tim-kiem.iml" />
+    </modules>
+  </component>
+</project>
